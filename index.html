@@ -1,23 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LazySaiyan</title>
-<style>
-  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-         background:#0b1a2a; color:#e8dcc0; font-family:Georgia, serif; text-align:center; }
-  a { color:#d9a441; }
-  h1 { letter-spacing:.08em; }
-  p { font-family:Verdana, sans-serif; font-size:.9rem; line-height:1.6; }
-</style>
+<meta name="description" content="LazySaiyan is a solo game developer. Underlooter, a Minesweeper and match-3 hybrid for Android and browser, is the current game.">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700..800&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">LazySaiyan</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/" aria-current="page">Home</a>
+      <a href="underlooter.html">Underlooter</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:alazysaiyan@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <h1>LazySaiyan</h1>
-  <p>Indie games.<br>
-     <a href="https://lazysaiyan.itch.io">lazysaiyan.itch.io</a><br>
-     Contact: alazysaiyan@gmail.com</p>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Small puzzle games, finished one at a time.</h1>
+        <p class="lede">LazySaiyan is one person making pixel-art puzzle games. The current
+        one is Underlooter, where you sweep a sunken wreck like a Minesweeper board and then
+        pull the treasure out in a move-limited match-3.</p>
+        <p class="muted">Underlooter is on Google Play for Android and playable in a browser
+        on itch.io. It works offline, has nothing to buy, and its only ads are optional
+        rewarded videos you can ignore.</p>
+        <div class="btn-row">
+          <a class="btn" href="underlooter.html">See Underlooter</a>
+          <a class="btn btn--ghost" href="mailto:alazysaiyan@gmail.com">alazysaiyan@gmail.com</a>
+        </div>
+      </div>
+      <img class="hero-shot" src="assets/shot-wreck.png" width="760" height="1500"
+           alt="Underlooter on a phone: a submarine hovering over an unswept 5 by 6 wreck grid, with hearts, gold and a dive timer along the top.">
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-label">Games</p>
+      <h2>Everything released so far</h2>
+
+      <div class="index-row">
+        <div class="index-num">01</div>
+        <div>
+          <h3>Underlooter</h3>
+          <p>Minesweeper meets match-3. Dive to sunken wrecks, work out where the mines are
+          by logic, then extract what you found in a match-3 board with a limited number of
+          moves. Spend the gold at the Dock on hull, sonar and salvage upgrades. Depth has
+          no ceiling.</p>
+          <p class="small muted">Android and browser. 2026.
+          <a href="underlooter.html">Details</a>,
+          <a href="https://play.google.com/store/apps/details?id=com.lazysaiyan.underlooter">Google Play</a>,
+          <a href="https://lazysaiyan.itch.io/underlooter">itch.io</a>,
+          <a href="privacy.html">privacy policy</a>.</p>
+        </div>
+      </div>
+
+      <div class="index-row">
+        <div class="index-num">02</div>
+        <div>
+          <h3>BlockBlock</h3>
+          <p>Create a line before the time runs out. A small browser arcade puzzle.</p>
+          <p class="small muted">Browser.
+          <a href="https://lazysaiyan.itch.io/blockblock">itch.io</a>.</p>
+        </div>
+      </div>
+
+      <div class="index-row">
+        <div class="index-num">03</div>
+        <div>
+          <h3>Rewards &amp; Twists</h3>
+          <p>A one-page tabletop RPG system for space bounty hunters.</p>
+          <p class="small muted">Tabletop, PDF.
+          <a href="https://lazysaiyan.itch.io/rewards-twists">itch.io</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="split-media shot-pair">
+        <img src="assets/shot-map.png" width="760" height="1500"
+             alt="The Underlooter world map: depth nodes at 25, 50, 75 and 100 metres linked in a chain, with earned stars under each and a submarine beside the current depth.">
+        <img src="assets/shot-dock.png" width="760" height="1500"
+             alt="The Dock upgrade screen listing HP, moves, scan coverage and gold multiplier, with Hull Plating and Wide Sonar available to buy.">
+      </div>
+      <div>
+        <p class="section-label">About</p>
+        <h2>One developer, no studio</h2>
+        <p>Everything in these games is built and shipped by one person: design, code, art
+        and audio, with credited public-domain art packs filling the gaps. There is no
+        publisher and no team behind the name.</p>
+        <p class="muted">Underlooter is written in Godot 4 and exports to Android and the
+        web from the same project, which is why the browser build and the phone build play
+        identically.</p>
+        <p class="muted">Bug reports, feedback and business enquiries all go to the same
+        address, and I read all of them.</p>
+        <div class="btn-row">
+          <a class="btn btn--ghost" href="mailto:alazysaiyan@gmail.com">Email LazySaiyan</a>
+          <a class="btn btn--ghost" href="https://lazysaiyan.itch.io">itch.io profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>LazySaiyan, independent game developer.</span>
+    <span class="foot-links">
+      <a href="underlooter.html">Underlooter</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:alazysaiyan@gmail.com">alazysaiyan@gmail.com</a>
+    </span>
+  </div>
+</footer>
+
 </body>
 </html>
